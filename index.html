@@ -217,6 +217,222 @@ footer{background:#111;padding:32px 5%;display:flex;align-items:center;justify-c
   .can-grid{grid-template-columns:repeat(2,1fr)}
   footer{flex-direction:column;align-items:flex-start}
 }
+  
+/* ==================================================
+   PARS SHAMIN - TEAM SECTION
+   Clean & Responsive Design
+   Reference: Provided Screenshot
+================================================== */
+
+#team.team-section {
+    background: #f5f2eb;
+    padding-block: 85px 100px;
+    direction: rtl;
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+}
+
+/* ---------- Section Heading ---------- */
+
+#team .team-heading {
+    text-align: right;
+    margin-bottom: 38px;
+}
+
+#team .team-eyebrow {
+    display: block;
+    color: #93451f;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+#team .team-title {
+    color: #191714;
+    font-size: clamp(30px, 3.2vw, 42px);
+    font-weight: 900;
+    line-height: 1.5;
+    letter-spacing: -1.1px;
+    margin: 0 0 12px;
+}
+
+#team .team-lead {
+    color: #625e57;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 2.1;
+    letter-spacing: -0.3px;
+    max-width: 760px;
+    margin: 0;
+}
+
+/* ---------- Profile Card ---------- */
+
+#team .team-profile {
+    display: grid;
+    grid-template-columns: 205px minmax(0, 1fr);
+    gap: 38px;
+    align-items: center;
+
+    direction: rtl;
+
+    margin-top: 34px;
+    padding: 38px;
+
+    background: #ffffff;
+    border: 1px solid #e6e0d6;
+    border-radius: 26px;
+
+    box-shadow: 0 15px 45px rgba(48, 36, 24, 0.045);
+
+    transition:
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+#team .team-profile:hover {
+    border-color: #d8cbbd;
+    box-shadow: 0 22px 55px rgba(48, 36, 24, 0.09);
+}
+
+/* ---------- Profile Image ---------- */
+
+#team .team-photo {
+    width: 205px;
+    height: 205px;
+    overflow: hidden;
+    border-radius: 24px;
+    background: linear-gradient(145deg, #342c2b, #71351f, #a44319);
+    position: relative;
+}
+
+#team .team-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: inherit;
+    transition: transform .6s ease;
+}
+
+#team .team-profile:hover .team-photo img {
+    transform: scale(1.05);
+}
+
+/* ---------- Profile Text ---------- */
+
+#team .team-content {
+    min-width: 0;
+    text-align: right;
+}
+
+#team .team-role {
+    display: inline-block;
+    color: #93451f;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+#team .team-content h3 {
+    color: #191714;
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 1.7;
+    letter-spacing: -0.8px;
+    margin: 0 0 20px;
+}
+
+#team .team-content p {
+    color: #625e57;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 2.4;
+    letter-spacing: -0.3px;
+    margin: 0;
+    max-width: 75ch;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 900px) {
+
+    #team .team-profile {
+        grid-template-columns: 180px minmax(0, 1fr);
+        gap: 26px;
+        padding: 28px;
+    }
+
+    #team .team-photo {
+        width: 180px;
+        height: 180px;
+    }
+
+    #team .team-content h3 {
+        font-size: 27px;
+    }
+
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 620px) {
+
+    #team.team-section {
+        padding-block: 60px;
+    }
+
+    #team .team-heading {
+        margin-bottom: 28px;
+    }
+
+    #team .team-title {
+        font-size: 29px;
+        letter-spacing: -0.6px;
+    }
+
+    #team .team-lead {
+        font-size: 14px;
+        line-height: 2.1;
+    }
+
+    #team .team-profile {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    #team .team-photo {
+        width: 100%;
+        height: 260px;
+        border-radius: 17px;
+    }
+
+    #team .team-content h3 {
+        font-size: 25px;
+        margin-bottom: 14px;
+    }
+
+    #team .team-content p {
+        font-size: 14px;
+        line-height: 2.2;
+    }
+
+}
+
+/* ---------- Reduced Motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #team .team-profile,
+    #team .team-photo img {
+        transition: none;
+    }
+
+}
 </style>
 </head>
 <body>
@@ -398,6 +614,66 @@ footer{background:#111;padding:32px 5%;display:flex;align-items:center;justify-c
       <div class="cert-pill"><div class="cert-dot"></div>NACE · SSPC · IPS</div>
       <div class="cert-pill"><div class="cert-dot"></div>ASTM بین‌المللی</div>
     </div>
+  </div>
+</section>
+
+
+<section class="section team-section" id="team">
+  <div class="wrap">
+
+    <!-- Section Heading -->
+    <div class="team-heading reveal">
+      <span class="team-eyebrow">
+        ارتباط با پارس شمین
+      </span>
+
+      <h2 class="team-title">
+        مدیریت مالی و فروش
+      </h2>
+
+      <p class="team-lead">
+        ارتباطی شفاف و منظم برای پیگیری درخواست‌ها،
+        امور مالی و سفارش‌های مشتریان صنعتی.
+      </p>
+    </div>
+
+    <!-- Profile Card -->
+    <div class="team-profile reveal">
+
+      <!-- Profile Image -->
+      <div class="team-photo">
+        <img
+          src="https://YOUR-IMAGE-LINK.jpg"
+          alt="مدیر مالی و فروش پارس شمین"
+          loading="lazy"
+          width="220"
+          height="220"
+        >
+      </div>
+
+      <!-- Profile Content -->
+      <div class="team-content">
+
+        <span class="team-role">
+          مدیر مالی و فروش
+        </span>
+
+        <h3>
+          زهره شریفی نامی
+        </h3>
+
+        <p>
+          خانم زهره شریفی نامی در جایگاه مدیر مالی و فروش پارس شمین،
+          مسئولیت پیگیری امور مالی و فرآیندهای فروش مجموعه را بر عهده دارند.
+          این بخش با تمرکز بر هماهنگی درخواست‌های مشتریان،
+          پیگیری استعلام قیمت و سفارش‌ها و ایجاد ارتباطی روشن
+          در مسیر همکاری فعالیت می‌کند.
+        </p>
+
+      </div>
+
+    </div>
+
   </div>
 </section>
 
