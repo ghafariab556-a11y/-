@@ -433,6 +433,237 @@ footer{background:#111;padding:32px 5%;display:flex;align-items:center;justify-c
     }
 
 }
+  
+/* PARS SHAMIN — ARTICLE LIBRARY */
+
+#articles {
+    background: #fff;
+    padding: 72px 5%;
+    scroll-margin-top: 82px;
+}
+
+#articles .section-head {
+    margin-bottom: 30px;
+}
+
+#articles .section-label {
+    color: #E8510A;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 9px;
+}
+
+#articles .section-title {
+    color: #1A1A1A;
+    font-size: clamp(22px, 3vw, 34px);
+    font-weight: 900;
+    line-height: 1.5;
+}
+
+#articles .section-desc {
+    color: #444;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+#articles .search-panel {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fff;
+    border: 1px solid #E8E4DF;
+    border-radius: 15px;
+    padding: 18px;
+    margin: 26px 0 20px;
+    box-shadow: 0 12px 35px rgba(20,20,20,.035);
+}
+
+#articles .search-panel input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #1A1A1A;
+    font: inherit;
+    font-size: 14px;
+}
+
+#articles .search-icon {
+    color: #E8510A;
+    font-size: 20px;
+}
+
+#articles .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+#articles .filter-btn {
+    background: #fff;
+    border: 1px solid #E8E4DF;
+    color: #444;
+    padding: 7px 14px;
+    border-radius: 30px;
+    font: 600 12px 'Vazirmatn', sans-serif;
+    cursor: pointer;
+    transition: .2s;
+}
+
+#articles .filter-btn:hover,
+#articles .filter-btn[aria-pressed="true"] {
+    background: #E8510A;
+    border-color: #E8510A;
+    color: #fff;
+}
+
+#articles .articles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+#articles .article-card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid #E8E4DF;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all .25s;
+}
+
+#articles .article-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0,0,0,.07);
+    border-color: #f0c2ae;
+}
+
+#articles .article-art {
+    height: 155px;
+    background: linear-gradient(135deg,#272727,#555);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+}
+
+#articles .article-art:before {
+    content: "";
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    border: 24px solid rgba(232,81,10,.7);
+    border-radius: 50%;
+    transform: translate(65px,30px);
+}
+
+#articles .article-art span {
+    position: relative;
+    font-size: 35px;
+    font-weight: 900;
+}
+
+#articles .article-art.alt:before {
+    border-color: rgba(255,255,255,.25);
+    transform: translate(-65px,25px);
+}
+
+#articles .article-art.gold {
+    background: linear-gradient(135deg,#4a3423,#171717);
+}
+
+#articles .article-art.gold:before {
+    border-color: rgba(222,164,50,.6);
+}
+
+#articles .article-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+#articles .article-meta {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    color: #888;
+    font-size: 10px;
+    margin-bottom: 9px;
+}
+
+#articles .article-tag {
+    color: #E8510A;
+    background: #FFF0EA;
+    border-radius: 20px;
+    padding: 3px 9px;
+    font-weight: 700;
+}
+
+#articles .article-body h3 {
+    color: #1A1A1A;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 7px;
+}
+
+#articles .article-body p {
+    color: #444;
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+#articles .read-link {
+    margin-top: auto;
+    color: #E8510A;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+#articles .read-link:hover {
+    text-decoration: underline;
+}
+
+#articles .empty-state {
+    display: none;
+    background: #F7F7F5;
+    padding: 22px;
+    border-radius: 12px;
+    color: #888;
+    text-align: center;
+}
+
+#articles .article-card[hidden] {
+    display: none;
+}
+
+@media(max-width:900px) {
+    #articles .articles-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:560px) {
+    #articles {
+        padding: 52px 5%;
+    }
+
+    #articles .articles-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #articles .search-panel {
+        padding: 13px;
+    }
+}
+
 </style>
 </head>
 <body>
